@@ -15,7 +15,7 @@ Makefile                    shortcuts for everything below
 ```
 
 
-## Requirement
+## Requirements
 
 - A Java JDK and [sbt](https://www.scala-sbt.org/)
 - [Icarus Verilog](https://steveicarus.github.io/iverilog/) (`iverilog`) to run the testbench
