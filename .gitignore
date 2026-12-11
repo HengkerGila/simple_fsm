@@ -1,0 +1,14 @@
+# build output (recreate with `make sv` / `make sim`)
+build/
+generated/
+target/
+project/target/
+project/project/
+*.vcd
+
+# editors / IDEs
+.bsp/
+.metals/
+.bloop/
+.vscode/
+.idea/
